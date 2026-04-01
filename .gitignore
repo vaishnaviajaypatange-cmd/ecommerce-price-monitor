@@ -1,0 +1,15 @@
+# Database file — don't upload scraped data to GitHub
+products.db
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.scrapy/
+
+# VS Code settings
+.vscode/
+
+# Virtual environment (if you have one)
+venv/
+env/
