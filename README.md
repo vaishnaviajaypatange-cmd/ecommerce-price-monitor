@@ -56,11 +56,3 @@ price_monitor/
 
 ---
 
-## Interview pitch for this project
-
-> "I built a Scrapy spider that crawls all 50 pages of books.toscrape.com,
-> extracting title, price, rating and availability using CSS selectors and
-> automatic pagination via response.follow(). Each item passes through a
-> custom SQLite pipeline that stores ~1000 records. I configured
-> DOWNLOAD_DELAY and AUTOTHROTTLE for ethical crawling and set
-> ROBOTSTXT_OBEY = True throughout."
